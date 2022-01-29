@@ -6,7 +6,7 @@ The task given under ICP_1 was
 
 **1. Show that you have WebStorm installed on your machine**
 
-I have initially signed up Jetbrains account using my student email.
+Installed WebStorm on local Mac machine and have initially signed up Jetbrains account using my student email
 
 ![](https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/ICP1/Documentation/TASK_1.png)
 
