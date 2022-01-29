@@ -48,26 +48,44 @@ Here is the screenshot of the readme file which describes in brief about the cou
 
 **6.Create a wiki page for your first ICP(Web_ICP1) and explain what you did in your first ICP (use the screenshots took in step3)**
 
+https://github.com/Privar11/Web_Mobile_Programming_ICP/wiki/Web_ICP_1
 
+**7.Create a branch for your repo and make a pull request**
 
-**7.Fork any existing repository (Ex: https://github.com/angular/angular)**
+I have created a new branch with name WEB_ICP1, made all the changes from local and pushed them to the remote repository. A new pull request has been created using the new branch and pushed the changes to main branch.
 
-I have forked one of my projects repository from my team-mate.
+![](https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/ICP1/Documentation/TASK_7_1.png)
 
-![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_1/Documentation/Task_7.png)
+![](https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/ICP1/Documentation/TASK_7_2.png)
 
-**8.Create a branch for your repo and make a pull request**
+![](https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/ICP1/Documentation/TASK_7_3.png)
 
-![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_1/Documentation/Task_8%20(1).png)
+![](https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/ICP1/Documentation/TASK_7_4.png)
 
+![](https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/ICP1/Documentation/TASK_7_5.png)
 
-**9.Create an issue and describe your pull request**
+![](https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/ICP1/Documentation/TASK_7_6.png)
+
+**8.Create an issue and describe your pull request**
 
 An issue has been opened and a pull request has been described.
 
-![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_1/Documentation/Task_9.png)
+![](https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/ICP1/Documentation/TASK_8_1.png)
 
+![](https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/ICP1/Documentation/TASK_8_2.png)
 
-**10.Sync both local repositories with the source and documentation folders with the remote repository.**
+![](https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/ICP1/Documentation/TASK_8_3.png)
 
-![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_1/Documentation/Task_10%20(2).png)
+**9.Sync both local repositories with the source and documentation folders with the remote repository**
+
+Both local and remote repositories are in sync after merging the changes.
+
+![](https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/ICP1/Documentation/Task_9_1.png)
+
+**10.Fork any existing repository**
+
+I have forked one of the public python project from Google.
+
+![](https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/ICP1/Documentation/TASK_10_1.png)
+
+![](https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/ICP1/Documentation/TASK_10_2.png)
