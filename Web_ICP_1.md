@@ -30,6 +30,8 @@ Cloning into local machine
 
 **3.Take screenshots of a repository creation and put them in the documentation folder in the local repository,and sync it to the remote repository** 
 
+https://github.com/Privar11/Web_Mobile_Programming_ICP/tree/main/Web_Programming/ICP1/Documentation
+
 I have created two folders under ICP_1 namely source and Documentation where the documentation contains all the screenshots of the ICP and Source contains all the required source code.
 
 **4.Create an HTML document named "index.html" and place it in the source folder**
