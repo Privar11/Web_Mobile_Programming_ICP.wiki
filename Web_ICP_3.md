@@ -1,7 +1,11 @@
 T. PRIYA VARSHA 
+
 Id: 16332852
+
 Task-1
+
 Objective:
+
 The main objective of this ICP is to learn about the media queries, responsive web design, Bootstrap, Grid layout, and basics of JavaScript
 Rock, Paper or Scissors Game
 The task is to design a Rock, Paper, or Scissors Game using HTML, JavaScript, and CSS. The basic rule of the game is when the player picks one of the 3 given options based on a random selection by the computer it picks the winner.
@@ -10,12 +14,12 @@ The task is to design a Rock, Paper, or Scissors Game using HTML, JavaScript, an
  
 Output after compiling the ICP is:
 
-https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/Web_ICP_3/Documentation/Output%20RPS1.png
+![](https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/Web_ICP_3/Documentation/Output%20RPS1.png)
  
 
 CSS file used for this HTML
 
-https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/Web_ICP_3/Documentation/RPS2.png
+![](https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/Web_ICP_3/Documentation/RPS2.png)
  
 
 The algorithm used in JavaScript
