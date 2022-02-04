@@ -28,7 +28,7 @@ When the Player selects one option, then the computer generates a random number 
 
 When the player wins:
 
-![] (https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/Web_ICP_3/Documentation/Output%20RPS2.png)
+![](https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/Web_ICP_3/Documentation/Output%20RPS2.png)
 
 When computer wins:
 
