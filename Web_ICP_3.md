@@ -22,13 +22,13 @@ CSS file used for this HTML
  
 The algorithm used in JavaScript
 
-https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/Web_ICP_3/Documentation/RPS3.png
+![](https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/Web_ICP_3/Documentation/Output%20RPS4.png)
  
 When the Player selects one option, then the computer generates a random number within the range of 0 to 1 and the user option has certain probability and so by calculating the probability score the winner is declared. Also, we have a score counter for each play whoever wins their score will be calculated. The output is as follows:
 
 When the player wins:
 
-![](https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/Web_ICP_3/Documentation/Output%20RPS2.png)
+![](https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/Web_ICP_3/Documentation/RPS1.png)
 
 When computer wins:
 
