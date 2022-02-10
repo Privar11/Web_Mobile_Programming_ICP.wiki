@@ -9,8 +9,7 @@ The required code is as follows:
  
 The above function makes an XML HTTP request and gets the data from an API.
 
-https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/Web_ICP_4/Documentation/Github%202.png
- 
+![](https://github.com/Privar11/Web_Mobile_Programming_ICP/blob/main/Web_Programming/Web_ICP_4/Documentation/Github%202.png) 
 
 
 The above function fetches the data when a username is found. And if not it pops up an alert message.
